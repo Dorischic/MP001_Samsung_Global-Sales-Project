@@ -14,7 +14,7 @@ I derived in-depth insights and observations from the data visualizations create
 I utilized these findings to design and develop a final interactive dashboard.
 I implemented slicers to enhance usability and interactivity across the dashboard.
 I integrated the slicers to connect and dynamically filter the various visualizations within the dashboard.
-<img width="591" height="365" alt="image" src="https://github.com/user-attachments/assets/9d792ae5-2648-48a2-8ced-f943fc8273eb" />
+
 Europe records the highest sales performance among all regions.
 Asia follows as the second strongest market in terms of sales.
 There is a significant gap in sales performance between the top two regions and the remaining regions.
@@ -25,3 +25,4 @@ Post-Analysis Observation
 During the post-analysis stage, I connected the pivot table visualizations using slicers to enable interactive filtering across the dashboard. I inserted slicers and used the Report Connections feature to link them to the relevant pivot visualizations.
 To improve the overall presentation and usability, I customized the slicers by removing the header and modifying the slicer colors to align with the dashboard design.
 By interacting with the slicers, I was able to filter the data dynamically and generate additional observations from the visualizations. Based on these observations, I provided appropriate insights and recommendations to support data-driven decision-making.
+<img width="1200" height="595" alt="image" src="https://github.com/user-attachments/assets/75d7a341-c4c5-41a8-839e-6333c1e243e7" />
